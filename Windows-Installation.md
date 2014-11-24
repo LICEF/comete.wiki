@@ -1,5 +1,3 @@
-# Windows Installation
-
 ### Requirements
 
 Install required products as explain in their documentation.

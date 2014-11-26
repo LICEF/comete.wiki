@@ -9,3 +9,41 @@ Install required products as explain in their documentation.
 
 ##### Runtime Environment
 * ​[Tomcat 7.0](http://tomcat.apache.org/download-70.cgi)
+
+Set the following Environement Variables (or properties) related to the previous installation: 
+
+```
+JAVA_HOME
+TOMCAT_HOME
+CATALINA_HOME (should be the same value as TOMCAT_HOME)
+CATALINA_OPTS with value : -Xmx1024m -XX:PermSize=64m -XX:MaxPermSize=256m -Dfile.encoding=UTF-8 -Dorg.apache.tomcat.util.buf.UDecoder.ALLOW_ENCODED_SLASH=true
+```
+Don't forget to adjust the PATH variable accordingly. 
+
+### Source Code Download
+
+Clone the following git repository: 
+```
+git clone https://github.com/LICEF/comete.git
+```
+A 'comete' folder will be created with all project sources at your current location. This 'comete' directory will be referenced as %COMETE_SRC% from now on.
+
+### Project Building
+
+1. Generate the main config file
+  
+    Duplicate the file `%COMETE_SRC%/src/main/resources/sample-core.properties` file and rename it `core.properties`. Adjust values with your settings.
+
+    Please note that whitespace characters in directories can cause execution problems. Until this issue is fixed, restrain from using locations with whitespace characters. This also concerns location properties using $user.home that usually translates to `C:\Documents and Settings\username`. Instead of using $user.home, it's important to use a fixed location like `C:\comete`. 
+
+2. Compilation the whole project with the following Maven command: 
+```
+mvn install
+```
+
+### Deployment
+
+At this point, COMETE is ready to be deployed.
+
+1. Drop the generated `%COMETE_SRC%/target/comete.war` file into Tomcat's webapp folder. 
+

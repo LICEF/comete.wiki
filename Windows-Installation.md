@@ -10,11 +10,10 @@ Install required products as explain in their documentation.
 ##### Runtime Environment
 * ​[Tomcat 7.0](http://tomcat.apache.org/download-70.cgi)
 
-Set the following Environement Variables (or properties) related to the previous installation: 
+Set the following Environement Variables (and Java Options) related to the previous installation: 
 
 ```
 JAVA_HOME
-TOMCAT_HOME
 CATALINA_HOME (should be the same value as TOMCAT_HOME)
 CATALINA_OPTS with value : -Xmx1024m -XX:PermSize=64m -XX:MaxPermSize=256m -Dfile.encoding=UTF-8 -Dorg.apache.tomcat.util.buf.UDecoder.ALLOW_ENCODED_SLASH=true
 ```
@@ -46,4 +45,19 @@ mvn install
 At this point, COMETE is ready to be deployed.
 
 1. Drop the generated `%COMETE_SRC%/target/comete.war` file into Tomcat's webapp folder. 
+
+2. FEDORA webapp deployment
+   
+   COMETE requires Fedora 4 to store some of its resources. 
+ * Download the [web archive](https://oss.sonatype.org/service/local/repositories/releases/content/org/fcrepo/fcrepo-webapp/4.0.0-beta-03/fcrepo-webapp-4.0.0-beta-03.war), rename it `fedora.war` and drop again into Tomcat's webapp folder. 
+ * Add the following Java option `-Dfcrepo.home=[comete.home]/fedora` where comete.home is the value you provided inside `core.properties`.
+
+### Testing
+
+* Start the Tomcat server. 
+* Try the User Interface at : `http://localhost:8080/comete`
+ 
+### Sparql Endpoint
+You can also dive into COMETE data with the following Snorql Web access:
+`http://206.167.88.43:8080/comete/snorql/`
 

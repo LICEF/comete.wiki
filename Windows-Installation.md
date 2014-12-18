@@ -31,7 +31,7 @@ A 'comete' folder will be created with all project sources at your current locat
 
 1. Generate the main config file
   
-    Duplicate the file `%COMETE_SRC%/src/main/resources/sample-core.properties` file and rename it `core.properties`. Adjust values with your settings.
+    Duplicate the file `%COMETE_SRC%/src/main/resources/conf/sample-core.properties` file and rename it `core.properties`. Adjust values with your settings.
 
     Please note that whitespace characters in directories can cause execution problems. Until this issue is fixed, restrain from using locations with whitespace characters. This also concerns location properties using $user.home that usually translates to `C:\Documents and Settings\username`. Instead of using $user.home, it's important to use a fixed location like `C:\comete`. 
 

@@ -46,12 +46,6 @@ At this point, COMETE is ready to be deployed.
 
 1. Drop the generated `%COMETE_SRC%/target/comete.war` file into Tomcat's webapp folder. 
 
-2. FEDORA webapp deployment
-   
-   COMETE requires Fedora 4 to store some of its resources. 
- * Download the [web archive](https://oss.sonatype.org/service/local/repositories/releases/content/org/fcrepo/fcrepo-webapp/4.0.0-beta-03/fcrepo-webapp-4.0.0-beta-03.war), rename it `fedora.war` and drop again into Tomcat's webapp folder. 
- * Add the following Java option `-Dfcrepo.home=[comete.home]/fedora` where comete.home is the value you provided inside `core.properties`.
-
 ### Testing
 
 * Start the Tomcat server. 

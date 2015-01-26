@@ -54,5 +54,5 @@ At this point, COMETE is ready to be deployed.
  
 ### Sparql Endpoint
 You can also dive into COMETE data with the following Snorql Web access:
-`http://206.167.88.43:8080/comete/snorql/`
+`http://localhost:8080/comete/snorql/`
 

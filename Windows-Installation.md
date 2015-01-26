@@ -52,12 +52,12 @@ At this point, COMETE is ready to be deployed.
 * Start the Tomcat server. 
 * Try the User Interface at : `http://localhost:8080/comete`
  
-### Sparql Endpoint
-You can also dive into COMETE data with the following Snorql Web access:
+### Pubby
+The Pubby frontend linked data access is available at:
 `http://localhost:8080/comete/snorql/`
 
-### Pubby
-Moreover, a linked data frontend access is available at:
+### Sparql Endpoint
+You can also dive into COMETE data with the following Snorql Web access:
 `http://localhost:8080/comete/snorql/`
 
 

@@ -56,3 +56,8 @@ At this point, COMETE is ready to be deployed.
 You can also dive into COMETE data with the following Snorql Web access:
 `http://localhost:8080/comete/snorql/`
 
+### Pubby
+Moreover, a linked data frontend access is available at:
+`http://localhost:8080/comete/snorql/`
+
+

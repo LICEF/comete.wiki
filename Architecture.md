@@ -1,5 +1,6 @@
 ### General View
+
+The following image shows the physical software components of the Comète project. 
 ![Architecture](https://github.com/LICEF/comete/blob/master/documentation/archiGeneral.gif)
 
-![Architecture2](https://github.com/LICEF/comete/raw/master/documentation/archiGeneral.gif)
 

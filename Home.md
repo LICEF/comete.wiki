@@ -10,6 +10,7 @@ Its main goals are :
 
 ### Installation
 * [Windows](../wiki/Windows-Installation)
+* [Linux](../wiki/Linux-Installation)
 * [Linked Data](../wiki/LinkedData-Installation)
 
 ### Usage

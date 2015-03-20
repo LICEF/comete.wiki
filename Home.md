@@ -12,8 +12,8 @@ Its main goals are :
 * [Windows](../wiki/Windows-Installation)
 * [Linked Data](../wiki/LinkedData-Installation)
 
-### Use
-* [Using Comète](../wiki/Using-Com%C3%A8te)
+### Usage
+* [Search](../wiki/Search)
 * [Administration](../wiki/Administration)
 * [LinkedData](../wiki/LinkedData)
 * [Sparql Endpoint](../wiki/Sparql-Endpoint)

@@ -1,6 +1,6 @@
 Welcome to the Comète wiki!
 
-Comète is a RDF-based web application over Jena Framework. 
+Comète is a RDF-based resource manager. 
 Its main goals are :
 - provide a repository to locate, aggregate, group into collections and distribute educational heritage
 - bring together a critical mass of learning resources in through harvesting and direct upload of metadata

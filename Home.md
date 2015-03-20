@@ -1,4 +1,4 @@
-Welcome to the Comète wiki!
+### Welcome to the Comète wiki!
 
 Comète is a RDF-based resource manager. 
 Its main goals are :

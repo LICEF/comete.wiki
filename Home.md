@@ -1,4 +1,4 @@
-Welcome to the Comete wiki!
+Welcome to the Comète wiki!
 
 ### Installation
 * [Windows](../wiki/Windows-Installation)

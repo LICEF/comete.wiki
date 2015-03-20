@@ -5,3 +5,4 @@ Welcome to the Comète wiki!
 * [Linked Data](../wiki/LinkedData)
 
 ### Usage
+* [Using Comète](../wiki/Using-Com%C3%A8te)

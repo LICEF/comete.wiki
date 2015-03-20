@@ -1,4 +1,4 @@
-A Linked Data portal is available and can be installed on top of a Comete repository. The Linked Data portal is implemented by an instance of a [Pubby](http://wifo5-03.informatik.uni-mannheim.de/pubby/) web application.  To generate this webapp:
+A Linked Data portal is available and can be installed on top of a Comète repository. The Linked Data portal is implemented by an instance of a [Pubby](http://wifo5-03.informatik.uni-mannheim.de/pubby/) web application.  To generate this webapp:
 
     cd ext/pubby
     ant war

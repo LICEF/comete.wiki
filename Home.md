@@ -13,7 +13,7 @@ Its main goals are :
 * [Linked Data](../wiki/LinkedData-Installation)
 
 ### Usage
-* [Search with Comète](../wiki/Search)
+* [Search with Comète](../wiki/Search-with-Com%C3%A8te)
 * [Administration](../wiki/Administration)
 * [LinkedData](../wiki/LinkedData)
 * [Sparql Endpoint](../wiki/Sparql-Endpoint)

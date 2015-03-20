@@ -18,3 +18,6 @@ Its main goals are :
 * [Administration](../wiki/Administration)
 * [LinkedData](../wiki/LinkedData)
 * [Sparql Endpoint](../wiki/Sparql-Endpoint)
+
+### Technical Documentation
+* [Architecture](../wiki/Architecture)

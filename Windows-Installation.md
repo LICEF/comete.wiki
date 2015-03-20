@@ -38,7 +38,7 @@ A 'comete' folder will be created with all project sources at your current locat
 
 2. Compilation the whole project with the following Maven command: 
 ```
-mvn install
+mvn package
 ```
 
 ### Deployment

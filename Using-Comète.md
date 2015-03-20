@@ -1,6 +1,7 @@
 This page lists the different ways to use Comète
 
-#### Comète Portal
+
+### Comète Portal
 The User Interface : `http://localhost:8080/comete`
  
 ### Comète Administrator interface

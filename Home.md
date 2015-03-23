@@ -15,7 +15,7 @@ Its main goals are :
 
 ### Usage
 * [Search with Comète](../wiki/Search-with-Com%C3%A8te)
-* [Access Open Data](../wiki/AccessOpenData)
+* [Access Open Data](../wiki/Access-Open-Data)
 * [Administration](../wiki/Administration)
 
 ### Technical Documentation

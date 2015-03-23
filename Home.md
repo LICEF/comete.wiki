@@ -15,9 +15,8 @@ Its main goals are :
 
 ### Usage
 * [Search with Comète](../wiki/Search-with-Com%C3%A8te)
+* [Access Open Data](../wiki/AccessOpenData)
 * [Administration](../wiki/Administration)
-* [LinkedData](../wiki/LinkedData)
-* [Sparql Endpoint](../wiki/Sparql-Endpoint)
 
 ### Technical Documentation
 * [Architecture](../wiki/Architecture)

@@ -1,11 +1,5 @@
 This is the main configuration file of COMETE.  It contains the following parameters:
 
-### project.name
-This should be the name of your repository (or organization).  This value will be displayed at the top of the Linked Data pages.
-
-### project.homepage
-This should be the URL of your COMETE instance (or your organization).  When someone click on the project name, it will be redirected to the specified location.  See ```project.name``` above.
-
 ### comete.home
 This is the folder where all the COMETE's data will be stored.  
 
@@ -20,8 +14,12 @@ sudo chmod 775 /var/lib/comete
 ```
 
 ### comete.repositoryName
-### comete.uri.prefix
+This should be the name of your repository.  This value is displayed at the top of the Linked Data pages in the header of the resources.
+
 ### comete.url
+This should be the URL of your COMETE instance.  This value is used to implement the link for the repository name at the top of the Linked Data pages in the header of the resources.  See ```comete.repositoryName``` above.
+
+### comete.uri.prefix
 ### comete.hostUrl
 ### comete.admin.email
 
@@ -29,10 +27,6 @@ This is the email address of the COMETE's administrator.  It is shown in the fol
 
 * Identification page of the COMETE's OAI-PMH endpoint.
 * RSS and Atom syndication feeds output.
-
-### comete.version
-
-This is the version number of COMETE.  This value should not be changed.
 
 ### comete.backup.home
 
@@ -55,3 +49,7 @@ This is the URL of the SPARQL endpoint of COMETE.  This value should not be chan
 ### smtp.host
 
 This is the hostname of IP address of your SMTP server.  This is used whenever COMETE needs to notify a user by email.  For now, it's used only by then Broken Link Manager.
+
+### comete.version
+
+This is the version number of COMETE.  This value should not be changed as it is computed from the ```pom.xml``` file.

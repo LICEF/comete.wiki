@@ -20,7 +20,11 @@ This should be the name of your repository.  This value is displayed at the top 
 This should be the URL of your COMETE instance.  This value is used to implement the link for the repository name at the top of the Linked Data pages in the header of the resources.  See ```comete.repositoryName``` above.
 
 ### comete.uri.prefix
+Each resource in the repository will be associated to a URI.  Most of the time, the start of the URI should be function of the hostname of the machine on which COMETE has been installed.  For example, if we set this parameter to ```http://host.domain.net/resource```, the URI of the learning objects would look like ```http://host.domain.net/resource/learningobject/3637894e-00c9-415a-9f5a-be509266d51d```.
+
 ### comete.hostUrl
+This is the URL of the hostname of the machine on which COMETE has been installed.  This value should not end by a slash(/) character.
+
 ### comete.admin.email
 
 This is the email address of the COMETE's administrator.  It is shown in the following locations:

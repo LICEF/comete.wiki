@@ -55,6 +55,6 @@ At this point, COMETE is ready to be deployed.
 
 ### External module
 
-Moreover, you can add a LinkedData portal service over your Comète instance as explained in the following page : [LinkedData](../wiki/LinkedData)
+Moreover, you can add a LinkedData portal service over your Comète instance as explained in the following page : [LinkedData Installation](../wiki/LinkedData-Installation)
 
 

@@ -43,7 +43,7 @@ mvn package
 
 ### Deployment
 
-At this point, COMETE is ready to be deployed.
+At this point, Comète is ready to be deployed.
 
 1. Drop the generated `%COMETE_SRC%/target/comete.war` file into Tomcat's webapp folder. 
 

@@ -6,7 +6,7 @@ It is divided in two sections.  The left part contains a list of the repositorie
 
 At this moment, it is not possible through the graphical interface to program harvest operations as scheduled tasks.  A harvest must be launched manually.  Nevertheless, an administrator can use the underlying operating system facilities and the [Comète REST API](../wiki/Comete-REST-API) to implement it externally. 
 
-When the administrator edits either a new or existing repository definition, it is shown this edition dialog:
+When the administrator edits either a new or existing repository definition, he is shown this edition dialog:
 
 ![Administration Modify Repo Dialog](https://github.com/LICEF/comete/blob/master/documentation/screenshots/AdminModifyRepoDialog.png)
 

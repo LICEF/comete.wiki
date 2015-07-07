@@ -12,6 +12,7 @@ Its main goals are :
 * [Windows](../wiki/Windows-Installation)
 * [Linux](../wiki/Linux-Installation)
 * [Linked Data](../wiki/LinkedData-Installation)
+* [Setting Admin Password](../wiki/Setting-Admin-Password)
 
 ### Usage
 * [Search with Comète](../wiki/Search-with-Com%C3%A8te)

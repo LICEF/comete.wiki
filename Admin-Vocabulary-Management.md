@@ -6,7 +6,7 @@ It is divided in two parts.  The left side contains a list of the known vocabula
 
 * ID: User-friendly string identifying the vocabulary. It must not contain whitespace or special characters.
 * URI: Another relatively less user-friendly identifier of the vocabulary.  This identifier is often used in the 9.2.1-Source element of the LOM record.
-* Source Location: 
+* Source Location: Where can be found the vocabulary data.  2 possibilities: either locally in the ```${comete.home}/conf/vocabularies/${ID}``` folder or externally by following the URL.
 * Concept URI prefix:
 * Concept URI suffix: 
 * Linking predicate: RDF predicate used in the triples defining the relationship between the resource and its associated vocabulary concept.  By default, the predicate is http://purl.org/dc/terms/subject.  It might be useful to specify a different predicate to express a greater semantic value to the RDF triple. 

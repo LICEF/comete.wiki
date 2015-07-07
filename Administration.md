@@ -8,9 +8,9 @@ An ```Admin``` hyperlink should appear next to the COMETE logo at the top left c
 
 * [Import](../wiki/Admin-Import): To upload one or more metadata records.
 * [Harvest](../wiki/Admin-Harvest): To upload a collection of metadata records from an existing external repository.
-* [Identity Management](../wiki/Admin-IdentityManagement): To browse and merge persons and organizations referred by the metadata records. 
-* [Vocabulary Management](../wiki/Admin-VocabularyManagement): To edit the vocabulary definitions referred by the metadata records. 
-* [Record Validation](../wiki/Admin-RecordValidation): To edit the metadata record validation settings and browse their validity status.
-* [Broken Links Management](../wiki/Admin-BrokenLinksManagement): To perform a scan of all the metadata records to find the ones that point to dead links.
+* [Identity Management](../wiki/Admin-Identity-Management): To browse and merge persons and organizations referred by the metadata records. 
+* [Vocabulary Management](../wiki/Admin-Vocabulary-Management): To edit the vocabulary definitions referred by the metadata records. 
+* [Record Validation](../wiki/Admin-Record-Validation): To edit the metadata record validation settings and browse their validity status.
+* [Broken Links Management](../wiki/Admin-Broken-Links-Management): To perform a scan of all the metadata records to find the ones that point to dead links.
 * [Maintenance](../wiki/Admin-Maintenance): To perform maintenance tasks like backuping data, metamodel reinitialization, etc., and edit miscellaneous settings like notifications, etc.
 

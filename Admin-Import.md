@@ -1,4 +1,4 @@
-This page allows an administrator to upload one or more metadata records into the COMETE repository.
+This page allows an administrator to upload into Comète one or more metadata records into the COMETE repository.
 
 ![Administration Import](https://github.com/LICEF/comete/blob/master/documentation/screenshots/AdminImport.png)
 

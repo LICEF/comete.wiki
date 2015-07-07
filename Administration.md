@@ -2,7 +2,7 @@ To access the Administration interface, you must authenticate yourself as the ad
 
 ![AuthenticationDialog](https://github.com/LICEF/comete/blob/master/documentation/screenshots/AuthenticationDialog.png)
 
-Enter ```admin``` for Login and the correct password in the authentication dialog.
+Enter ```admin``` for Login and the [correct password](../wiki/Setting-Admin-Password) in the authentication dialog.
 
 An ```Admin``` hyperlink should appear next to the COMETE logo at the top left corner allowing you to reach the administrative functionalities:
 

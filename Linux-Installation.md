@@ -1,4 +1,4 @@
-This document describes the procedure to install COMETE on Linux, more specifically on the [Debian 8.1 (stable)](http://debian.org) distribution.  If you are using a different distribution of Linux, the commands might differ significantly.
+This document describes the procedure to install Comète on Linux, more specifically on the [Debian 8.1 (stable)](http://debian.org) distribution.  If you are using a different distribution of Linux, the commands might differ significantly.
 
 ### Requirements
 
@@ -44,7 +44,7 @@ mvn package
 
 ### Deployment
 
-At this point, COMETE is ready to be deployed.
+At this point, Comète is ready to be deployed.
 
 1. Copy the generated `$COMETE_SRC/target/comete.war` file into Tomcat's webapp folder (`/var/lib/tomcat8/webapps`). 
 

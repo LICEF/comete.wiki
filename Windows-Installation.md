@@ -30,7 +30,7 @@ A 'comete' folder will be created with all project sources at your current locat
 
 ### Project Building
 
-1. Generate the [main config](../wiki/core.properties) file
+1. Generate the [main config file](../wiki/core.properties).
   
     Duplicate the file `%COMETE_SRC%/src/main/resources/conf/sample-core.properties` file and rename it `core.properties`. Adjust values with your settings.
 

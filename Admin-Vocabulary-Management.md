@@ -41,3 +41,13 @@ Additional explanations might be helpful to understand how the Concept URI prefi
  * The predicate of the triple is the Linking predicate. 
  * The object of the triple is an URI composed of the concatenation of the Concept URI prefix + the concept identifier + the Concept URI suffix (if defined).
 
+### Updating vocabularies
+
+When a new version of a vocabulary is available, the administrator should update it in Comète as well.  Here are the steps to proceed:
+
+1. Select the vocabulary to update.
+2. Click the ```Modify``` button.
+3. For a locally stored vocabulary, click the ```...``` button and pick the file of the new version of the vocabulary.  For an external vocabulary, update the location if it has changed.  Most likely that it is the same though so there is nothing to do in this case.
+4. Click the ```OK``` button.
+
+That's it.  The vocabulary will be updated either with the data of the new file for a local vocabulary or with the latest online version for an external vocabulary.

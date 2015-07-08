@@ -7,7 +7,6 @@ Its main goals are :
 - enable data mining across multiple metadata schemas
 - provide tools to other stakeholders through an open source project
 
-
 ### Installation
 * [Windows](../wiki/Windows-Installation)
 * [Linux](../wiki/Linux-Installation)
@@ -16,8 +15,24 @@ Its main goals are :
 
 ### Usage
 * [Search with Comète](../wiki/Search-with-Com%C3%A8te)
+ * [Advanced Search](../wiki/Advanced-Search)
+ * [Thematic Search](../wiki/Thematic-Search)
+ * [Collections](../wiki/Collections)
 * [Access Open Data](../wiki/Access-Open-Data)
 * [Administration](../wiki/Administration)
+ * [Import](../wiki/Admin-Import)
+ * [Harvest](../wiki/Admin-Harvest)
+ * [Identity Management](../wiki/Admin-Identity-Management)
+ * [Vocabulary Management](../wiki/Admin-Vocabulary-Management)
+ * [Record Validation](../wiki/Admin-Record-Validation)
+ * [Broken Links Management](../wiki/Admin-Broken-Links-Management)
+ * [Maintenance](../wiki/Admin-Maintenance)
+ * [Deleting records and managing flags](../wiki/Admin-Deleting-Records-and-Managing-Flags)
+ * [Using SPARQL](../wiki/Admin-Using-SPARQL)
+
+### Varia
+* [REST API](../wiki/Comete-REST-API)
+* [OAI-PMH](../wiki/OAI-PMH)
 
 ### Technical Documentation
 * [Architecture](../wiki/Architecture)

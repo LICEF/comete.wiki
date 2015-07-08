@@ -28,11 +28,12 @@ Its main goals are :
  * [Broken Links Management](../wiki/Admin-Broken-Links-Management)
  * [Maintenance](../wiki/Admin-Maintenance)
  * [Deleting records and managing flags](../wiki/Admin-Deleting-Records-and-Managing-Flags)
- * [Using SPARQL](../wiki/Admin-Using-SPARQL)
-
-### Varia
-* [REST API](../wiki/Comete-REST-API)
-* [OAI-PMH](../wiki/OAI-PMH)
+* Other Interfaces
+ * [REST API](../wiki/Comete-REST-API)
+ * [OAI-PMH](../wiki/OAI-PMH)
+ * [SPARQL](../wiki/SPARQL)
+    * [Snorql](../wiki/Snorql)
+    * [Fuseki](../wiki/Fuseki)
 
 ### Technical Documentation
 * [Architecture](../wiki/Architecture)

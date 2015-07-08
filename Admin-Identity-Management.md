@@ -28,7 +28,7 @@ Again, it is divided in two parts, a list of persons on the left side and their 
 * ```Start```: To initiate the persons unification task.
 * ```Previous```: To jump to the previous group of similar persons.
 * ```Next```: To jump to the next group of similar persons.
-* ```Take off```: To remove the selected persons.  
+* ```Take off```: To remove the selected persons from the group of similar persons if the administrator believes that they are different entities.  This is sometimes useful because the heuristics used to determine similar persons are not 100% accurate.  
 * ```Merge```: To merge the selected persons into one.
 
 When the unification task is started, the number of similar groups found will be displayed at the top of the list, on the left side.  For each group of similar persons, the administrator can select the persons that he wants to merge together.  For convenience, he can check all the persons in one click if he clicks on the checkbox at the top of the list of persons.  It's possible to navigate through the groups of similar persons using the ```Previous``` and ```Next``` buttons.  
@@ -39,7 +39,7 @@ When some persons are merged together as one, the administrator will be shown th
 
 Then, he can edit the detailed information of the unified person. This is useful to select the right value for each attribute.  For example, if the similar persons have different emails, the administrator will be able to pick the most adequate email among all the similar persons' emails or even provide a new value.  As another example, if the similar persons have different pictures, the administrator will be able to pick the one that is the most recent, or again, provide a new picture.
 
-When similar persons are merged together, the different attribute values are not lost.  They are actually accumulated.  However only the most appropriate value will be shown later in the interface, when search queries are performed, even the hidden values will be considered.
+When similar persons are merged together, the different attribute values are not lost.  They are actually accumulated as alternate values that will still be available for ulterior merges.  Naturally, only the the most appropriate value will be visible through the interface and considered when performing search queries.  The alternate values are otherwise invisible for the normal users.
 
 The other pair of tools looks alike but this time they are used to handle the organizations.
 

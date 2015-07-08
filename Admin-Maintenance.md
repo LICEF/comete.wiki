@@ -18,6 +18,6 @@ It's also possible to reinitialize the metamodel for a specific record by specif
 
 The Backup section contains only one ```Start Backup``` button.  As its name implies, it launches an asynchronous task that will copy and archive all the data of the system into the folder specified by the ```${comete.backup.home}``` property of the [main config file](../wiki/core.properties).  This can take several minutes depending on the amount of data to backup.
 
-Of course, in case of needs, the administrator may wish to use the latest backup file to [restore the data of the system](../wiki/Restaure-Data-From-Backup).
+Of course, in case of needs, the administrator may wish to use the latest backup file to [restore the data of the system](../wiki/Restore-Data-From-Backup).
 
 The Notifications section contains a text field where the administrator can enter his email address and boxes that can be checked if he wishes to be notified for some events.

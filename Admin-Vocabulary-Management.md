@@ -6,9 +6,9 @@ It is divided in two parts.  The left side contains a list of the known vocabula
 
 * ID: User-friendly string identifying the vocabulary. It must not contain whitespace or special characters.
 * URI: Another relatively less user-friendly identifier of the vocabulary.  This identifier is often used in the 9.2.1-Source element of the LOM record.
-* Source Location: Where can be found the vocabulary data.  2 possibilities: either locally in the ```${comete.home}/conf/vocabularies/${ID}``` folder or externally by following the URL.
-* Concept URI prefix:
-* Concept URI suffix: 
+* Source Location: Where can be found the vocabulary data: either locally or externally.  See the Modify Vocabulary dialog below for additional information on this attribute.
+* Concept URI prefix: The first part of the URI used to represent a concept to which a resource is associated to.   See the Modify Vocabulary dialog below for additional information on this attribute.  
+* Concept URI suffix: The last part of the URI used to represent a concept to which a resource is associated to.    See the Modify Vocabulary dialog below for additional information on this attribute.  
 * Linking predicate: RDF predicate used in the triples defining the relationship between the resource and its associated vocabulary concept.  By default, the predicate is http://purl.org/dc/terms/subject.  It might be useful to specify a different predicate to express a greater semantic value to the RDF triple. 
 * Navigable: Indicates whether the vocabulary can be used by the [Thematic Navigation](../wiki/Thematic-Navigation) search.
 * Aliases: List of alternative values for the 9.2.1-Source LOM element that are used to recognize the vocabulary when digesting the imported metadata records.
@@ -22,4 +22,22 @@ The list of Aliases can also be modified using the ```Add``` or ```Delete``` but
 When the administrator either add a new vocabulary or modify an existing one, he is shown this edition dialog:
 
 ![Administration Vocabulary Modification Dialog](https://github.com/LICEF/comete/blob/master/documentation/screenshots/AdminVocabularyManagementModifDialog.png)
+
+Here is a description of the various attributes of a vocabulary definition:
+
+* ID: User-friendly string identifying the vocabulary. It must not contain whitespace or special characters.  This identifier is used for the name of the directory containing the vocabulary data.  Its location is ```${comete.home}/conf/vocabularies/${ID}```. 
+* External voc. (URL): Location of the vocabulary data file on Internet.  The system will import the data and store them locally in Comète (see ID attribute above).
+* OR local voc. (file): Location of the vocabulary data file on the local file system.  Only the filename is displayed as the original location is not kept.  Instead, the system will import the data and store them locally in Comète (see ID attribute above). 
+* Concept URI prefix: The first part of the URI used to represent a concept to which a resource is associated to.
+* Concept URI suffix: The last part of the URI used to represent a concept to which a resource is associated to.
+* Linking predicate: RDF predicate used in the triples defining the relationship between the resource and its associated vocabulary concept.  By default, the predicate is http://purl.org/dc/terms/subject.  It might be useful to specify a different predicate to express a greater semantic value to the RDF triple. 
+
+Additional explanations might be helpful to understand how the Concept URI prefix and suffix and linking predicate are used.  Basically, when metadata records are imported into Comète, the classification elements are processed like this:
+
+1. The system tries to recognize the vocabulary looking at its source element.  If the source corresponds to a vocabulary URI or one of its aliases, we have a match.  Otherwise, the classification data is ignored.
+1. The concept identifier is retrieved: it's the last taxon ID of the taxon path.
+1. A RDF triple corresponding to the association of the resource to the vocabulary concept is built and stored in the system.
+ * The source of the triple is the URI of the resource.  
+ * The predicate of the triple is the Linking predicate. 
+ * The object of the triple is an URI composed of the concatenation of the Concept URI prefix + the concept identifier + the Concept URI suffix (if defined).
 

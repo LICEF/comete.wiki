@@ -7,11 +7,12 @@ Its main goals are :
 - enable data mining across multiple metadata schemas
 - provide tools to other stakeholders through an open source project
 
-### Installation
+### Installation & configuration
 * [Windows](../wiki/Windows-Installation)
 * [Linux](../wiki/Linux-Installation)
 * [Linked Data](../wiki/LinkedData-Installation)
 * [Setting Admin Password](../wiki/Setting-Admin-Password)
+* [Setting OAI-PMH](../wiki/Setting-OAI-PMH)
 
 ### Usage
 * [Search with Comète](../wiki/Search-with-Com%C3%A8te)
@@ -31,6 +32,7 @@ Its main goals are :
 * Other Interfaces
  * [REST API](../wiki/Comete-REST-API)
  * [OAI-PMH](../wiki/OAI-PMH)
+ * [RSS/Atom](../wiki/RSS-Atom)
  * [SPARQL](../wiki/SPARQL)
     * [Snorql](../wiki/Snorql)
     * [Fuseki](../wiki/Fuseki)

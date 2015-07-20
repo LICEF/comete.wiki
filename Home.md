@@ -18,7 +18,7 @@ Its main goals are :
 * [Search with Comète](../wiki/Search-with-Com%C3%A8te)
  * [Simple Search](../wiki/Simple-Search)
  * [Advanced Search](../wiki/Advanced-Search)
- * [Thematic Search](../wiki/Thematic-Search)
+ * [Thematic Navigation Search](../wiki/Thematic-Navigation-Search)
  * [Collections](../wiki/Collections)
 * [Access Open Data](../wiki/Access-Open-Data)
 * [Administration](../wiki/Administration)

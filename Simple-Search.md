@@ -16,7 +16,7 @@ Hence, the following query:
 
 ```open system```
 
-will look for resources that contains either ```open``` or ```system```.  Also, because it's a full-text search, words like ```opening```, ```opened```, ```opens``` will also be considered, and also, ```systems```, ```systemic```, and so on.
+will look for resources that contains either ```open``` or ```system```.  Also, because it's a full-text search, words like ```opening```, ```opened```, ```opens``` will also be considered, and so will ```systems```, ```systemic```, and so on.
 
 If the query looks like:
 

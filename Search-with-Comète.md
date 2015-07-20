@@ -2,7 +2,7 @@ There are many ways to search for resources in Comète:
 
 * [Simple Search](../wiki/Simple-Search): This is the default and the easiest way to perform a query.
 * [Advanced Search](../wiki/Advanced-Search): This type of search is used to perform complex queries involving multiple criterias on specific elements of metadata.
-* [Thematic Search](../wiki/Thematic-Search): This method allows a user to browse resources according to a hierarchical or  linear classification of terms.
+* [Thematic Navigation Search](../wiki/Thematic-Navigation-Search): This method allows a user to browse resources according to a hierarchical or  linear classification of terms.
 * [Collections](../wiki/Collections): Used to issue predetermined advanced queries that are defined by the administrator.
 
 ### Implementation

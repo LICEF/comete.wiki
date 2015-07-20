@@ -18,7 +18,7 @@ Here is the list of criterias that can be used:
 * Related to the category
 * Not related to the category
 
-Also for administrators, additional criterias are available:
+Also, for administrators, additional criterias are available:
 
 * From the harvested repository
 * Not from the harvested repository
@@ -35,5 +35,5 @@ To pick a classification concept, the Dialog Window looks like this:
 
 ![Dialog Classif Selector](https://github.com/LICEF/comete/blob/master/documentation/screenshots/DialogClassifSelector.png)
 
-To make complex queries, it is also possible to specify more than on search criteria.
+To make complex queries, it is also possible to specify more than on search criteria.  To add a search criteria, click the ```Add condition``` hyperlink and choose the appropriate logical operator ```OR``` or ```AND```.  To delete a search criteria, click the Trash icon at the beginning of the condition.
 

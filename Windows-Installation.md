@@ -9,7 +9,7 @@ Install required products as explain in their documentation.
 * [​Apache Ant](http://ant.apache.org/)
 
 ##### Runtime Environment
-* ​[Tomcat 7.0](http://tomcat.apache.org/download-70.cgi)
+* ​[Tomcat 8.0](http://tomcat.apache.org/download-80.cgi)
 
 Set the following Environement Variables (and Java Options) related to the previous installation: 
 

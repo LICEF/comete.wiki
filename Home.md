@@ -19,7 +19,7 @@ Its main goals are :
  * [Simple Search](../wiki/Simple-Search)
  * [Advanced Search](../wiki/Advanced-Search)
  * [Thematic Navigation Search](../wiki/Thematic-Navigation-Search)
- * [Collections](../wiki/Collections)
+ * [Collections Search](../wiki/Collections-Search)
 * [Access Open Data](../wiki/Access-Open-Data)
 * [Administration](../wiki/Administration)
  * [Import](../wiki/Admin-Import)

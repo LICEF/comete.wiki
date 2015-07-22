@@ -27,3 +27,4 @@ If desired, the result set can also be obtained in Atom or RSS format by clickin
 
 Also, two special navigation buttons are provided just before the total of found resources to either go back to the previous query (the left arrow) or go forward to the next query (the right arrow).  Of course, these buttons are enabled only when it makes sense.  For example, if you have made no queries yet, both buttons will be disabled. 
 
+Finally, [additional functionalities](../wiki/Admin-Deleting-Records-and-Managing-Flags) are available for the administrator.

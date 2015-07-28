@@ -31,7 +31,7 @@ Its main goals are :
  * [Maintenance](../wiki/Admin-Maintenance)
  * [Deleting records and managing flags](../wiki/Admin-Deleting-Records-and-Managing-Flags)
 * Other Interfaces
- * [REST API](../wiki/Comete-REST-API)
+ * [[Comète REST API|http://htmlpreview.github.io/?https://github.com/LICEF/comete/blob/master/documentation/REST-API/index.html]]
  * [OAI-PMH](../wiki/OAI-PMH)
  * [RSS/Atom](../wiki/RSS-Atom)
  * [SPARQL](../wiki/SPARQL)

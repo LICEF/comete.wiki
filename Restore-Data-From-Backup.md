@@ -3,7 +3,8 @@ In order to restore the data of the system, the administrator needs to have prio
 Here is the procedure to follow to restore the data:
 
 1. Shutdown Tomcat.
-1. Copy the desired backup file from the folder specified by the ```${comete.backup.home}``` property of the [main config file](../wiki/core.properties) into the folder ```${comete.home}```.
+1. Delete all the content of the folder specified by the ```${comete.home}``` property of the [main config file](../wiki/core.properties).
+1. Copy the desired backup file from the ```${comete.backup.home}``` folder into the ```${comete.home}``` folder.
 1. Restart Tomcat.
 
-The process of restoring the data will take several minutes depending on the amount of data to restore.  During this time, the system will not be usable by the users.  If they try to access the system, they will be shown an information page indicating that the system is temporarily out of service for maintenance reasons. 
+The process of restoring the data will take several minutes depending on the amount of data to restore.  During this time, the system will not be usable by the users.  If they try to access the system, they will be shown an information page indicating that the system is temporarily out of service for maintenance reasons.

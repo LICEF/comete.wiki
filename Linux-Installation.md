@@ -16,6 +16,13 @@ Install the required sotfware:
 sudo aptitude install git default-jdk maven2 tomcat8 tomcat8-admin
 ```
 
+Actually, for Maven, it's recommended to use a more recent version.  To this end, download the latest binary version from [here](http://maven.apache.org).  Uncompress the archive in /opt directory and adjust your environment like this:
+```
+export M3_HOME=/opt/apache-maven-3.3.9
+export M3=$M3_HOME/bin
+export PATH=$M3:$PATH
+```
+
 Adjust Tomcat's options by adding this line at the end of /etc/default/tomcat8 file: 
 ```
 JAVA_OPTS="${JAVA_OPTS} -Xmx1024m -XX:PermSize=1024m -XX:MaxPermSize=1024m -Dfile.encoding=UTF-8 -Dorg.apache.tomcat.util.buf.UDecoder.ALLOW_ENCODED_SLASH=true"
